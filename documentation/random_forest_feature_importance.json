@@ -1,0 +1,18 @@
+{
+    "experiment": "Random Forest Permutation Importance",
+    "horizons": [
+        1,
+        6,
+        24
+    ],
+    "method": "Permutation importance",
+    "scoring": "negative mean absolute error",
+    "repeats": 3,
+    "sample_size_per_horizon": 1500,
+    "random_state": 42,
+    "validation_period": "2019-01-01 to 2019-12-31 UTC",
+    "features": 26,
+    "final_test_evaluated": false,
+    "combined_results": "/content/drive/MyDrive/GridSense/results/metrics/random_forest_permutation_importance.csv",
+    "plot": "/content/drive/MyDrive/GridSense/results/figures/random_forest_feature_importance.png"
+}

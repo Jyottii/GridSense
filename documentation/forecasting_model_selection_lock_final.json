@@ -1,0 +1,41 @@
+{
+  "project": "GridSense",
+  "selection_date_utc": "2026-12-01T18:21:15.700100+00:00",
+  "selection_basis": "2019 chronological validation set",
+  "final_test_period": "2020-01-01 to 2020-09-30 UTC",
+  "final_test_evaluated": true,
+  "forecasting_architecture": {
+    "1h": {
+      "model": "Weighted ensemble",
+      "random_forest_weight": 0.5,
+      "hist_gradient_boosting_weight": 0.5,
+      "validation_mae_mw": 654.415298,
+      "validation_rmse_mw": 864.440298
+    },
+    "6h": {
+      "model": "Weighted ensemble",
+      "random_forest_weight": 0.75,
+      "hist_gradient_boosting_weight": 0.25,
+      "validation_mae_mw": 1040.999313,
+      "validation_rmse_mw": 1544.666922
+    },
+    "24h": {
+      "model": "Random Forest",
+      "random_forest_weight": 1.0,
+      "hist_gradient_boosting_weight": 0.0,
+      "validation_mae_mw": 1345.581084,
+      "validation_rmse_mw": 2216.207087
+    }
+  },
+  "selection_rules": [
+    "Model configurations selected using validation data only.",
+    "No final test results used for model selection.",
+    "Chronological split must remain unchanged.",
+    "No future actual demand or renewable generation may enter model features.",
+    "Final test must be evaluated only after all configurations are locked.",
+    "No further model tuning based on final test performance."
+  ],
+  "status": "FINALIZED_AFTER_FINAL_TEST_EVALUATION",
+  "final_test_evaluation_report": "final_test_forecasting_evaluation.json",
+  "final_test_used_for_tuning": false
+}

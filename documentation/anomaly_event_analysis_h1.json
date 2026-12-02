@@ -1,0 +1,23 @@
+{
+    "project": "GridSense",
+    "forecast_horizon_hours": 1,
+    "forecast_model": "Random Forest",
+    "clustering_method": "Consecutive hourly consensus anomalies",
+    "maximum_gap_hours": 1,
+    "total_validation_observations": 8759,
+    "consensus_anomaly_observations": 65,
+    "distinct_anomaly_events": 46,
+    "mean_event_duration_hours": 1.4130434782608696,
+    "maximum_event_duration_hours": 3.0,
+    "severity_distribution": {
+        "Moderate": 29,
+        "High": 11,
+        "Critical": 6
+    },
+    "direction_distribution": {
+        "Overprediction": 25,
+        "Underprediction": 21
+    },
+    "ground_truth_event_verification": false,
+    "final_test_evaluated": false
+}

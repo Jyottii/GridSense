@@ -1,0 +1,189 @@
+{
+    "project": "GridSense",
+    "evaluation_period": {
+        "start": "2020-01-01 00:00:00+00:00",
+        "end": "2020-09-30 23:00:00+00:00"
+    },
+    "evaluation_type": "Chronological untouched final holdout",
+    "model_selection_source": "2019 validation only",
+    "final_test_used_for_tuning": false,
+    "locked_architecture": {
+        "1": {
+            "random_forest_weight": 0.5,
+            "hist_gradient_boosting_weight": 0.5
+        },
+        "6": {
+            "random_forest_weight": 0.75,
+            "hist_gradient_boosting_weight": 0.25
+        },
+        "24": {
+            "random_forest_weight": 1.0,
+            "hist_gradient_boosting_weight": 0.0
+        }
+    },
+    "results": [
+        {
+            "horizon_hours": 1,
+            "model": "Random Forest",
+            "observations": 6575,
+            "MAE_MW": 842.7431730943961,
+            "RMSE_MW": 1164.5725495300314,
+            "MAPE_percent": 1.6428026248819443,
+            "Bias_MW": -211.29123899467655
+        },
+        {
+            "horizon_hours": 1,
+            "model": "HistGradientBoosting",
+            "observations": 6575,
+            "MAE_MW": 804.870035572496,
+            "RMSE_MW": 1074.6930377953422,
+            "MAPE_percent": 1.5645329553303862,
+            "Bias_MW": -173.2826344750954
+        },
+        {
+            "horizon_hours": 1,
+            "model": "Locked Ensemble",
+            "observations": 6575,
+            "MAE_MW": 786.620064651944,
+            "RMSE_MW": 1065.9664219623896,
+            "MAPE_percent": 1.5315975022704238,
+            "Bias_MW": -192.2869367348861
+        },
+        {
+            "horizon_hours": 1,
+            "model": "Persistence",
+            "observations": 6575,
+            "MAE_MW": 1848.7102661596957,
+            "RMSE_MW": 2391.231582642111,
+            "MAPE_percent": 3.564759010054667,
+            "Bias_MW": 0.6500380228136882
+        },
+        {
+            "horizon_hours": 1,
+            "model": "Daily Seasonal Naive",
+            "observations": 6575,
+            "MAE_MW": 4049.948897338403,
+            "RMSE_MW": 6162.197305428204,
+            "MAPE_percent": 7.767704920764343,
+            "Bias_MW": 39.91634980988593
+        },
+        {
+            "horizon_hours": 1,
+            "model": "Weekly Seasonal Naive",
+            "observations": 6575,
+            "MAE_MW": 2226.397566539924,
+            "RMSE_MW": 3777.6899659224523,
+            "MAPE_percent": 4.295417072202025,
+            "Bias_MW": 195.68304182509505
+        },
+        {
+            "horizon_hours": 6,
+            "model": "Random Forest",
+            "observations": 6570,
+            "MAE_MW": 1412.7874890655632,
+            "RMSE_MW": 1988.1175437574511,
+            "MAPE_percent": 2.752709466013122,
+            "Bias_MW": -460.26087979230186
+        },
+        {
+            "horizon_hours": 6,
+            "model": "HistGradientBoosting",
+            "observations": 6570,
+            "MAE_MW": 1622.9138840207515,
+            "RMSE_MW": 2213.174358451195,
+            "MAPE_percent": 3.160783667018695,
+            "Bias_MW": -816.6822703812144
+        },
+        {
+            "horizon_hours": 6,
+            "model": "Locked Ensemble",
+            "observations": 6570,
+            "MAE_MW": 1417.198012092821,
+            "RMSE_MW": 1981.2366851856048,
+            "MAPE_percent": 2.7617459405117737,
+            "Bias_MW": -549.36622743953
+        },
+        {
+            "horizon_hours": 6,
+            "model": "Persistence",
+            "observations": 6570,
+            "MAE_MW": 8758.419330289193,
+            "RMSE_MW": 10711.282318177202,
+            "MAPE_percent": 16.897636143367286,
+            "Bias_MW": 12.021461187214612
+        },
+        {
+            "horizon_hours": 6,
+            "model": "Daily Seasonal Naive",
+            "observations": 6570,
+            "MAE_MW": 4051.470319634703,
+            "RMSE_MW": 6164.194642025777,
+            "MAPE_percent": 7.769557504107007,
+            "Bias_MW": 41.50745814307458
+        },
+        {
+            "horizon_hours": 6,
+            "model": "Weekly Seasonal Naive",
+            "observations": 6570,
+            "MAE_MW": 2226.481735159817,
+            "RMSE_MW": 3778.585373417003,
+            "MAPE_percent": 4.294595304690704,
+            "Bias_MW": 194.22176560121767
+        },
+        {
+            "horizon_hours": 24,
+            "model": "Random Forest",
+            "observations": 6552,
+            "MAE_MW": 1565.8515414534932,
+            "RMSE_MW": 2445.918744258897,
+            "MAPE_percent": 3.1264392775466923,
+            "Bias_MW": -730.5042703782873
+        },
+        {
+            "horizon_hours": 24,
+            "model": "HistGradientBoosting",
+            "observations": 6552,
+            "MAE_MW": 1954.8226030043336,
+            "RMSE_MW": 2864.5447867303615,
+            "MAPE_percent": 3.9033043154039984,
+            "Bias_MW": -1293.1162481005344
+        },
+        {
+            "horizon_hours": 24,
+            "model": "Locked Ensemble",
+            "observations": 6552,
+            "MAE_MW": 1565.8515414534932,
+            "RMSE_MW": 2445.918744258897,
+            "MAPE_percent": 3.1264392775466923,
+            "Bias_MW": -730.5042703782873
+        },
+        {
+            "horizon_hours": 24,
+            "model": "Persistence",
+            "observations": 6552,
+            "MAE_MW": 4052.131562881563,
+            "RMSE_MW": 6167.690694749941,
+            "MAPE_percent": 7.766823268875466,
+            "Bias_MW": 50.46001221001221
+        },
+        {
+            "horizon_hours": 24,
+            "model": "Daily Seasonal Naive",
+            "observations": 6552,
+            "MAE_MW": 4052.131562881563,
+            "RMSE_MW": 6167.690694749941,
+            "MAPE_percent": 7.766823268875466,
+            "Bias_MW": 50.46001221001221
+        },
+        {
+            "horizon_hours": 24,
+            "model": "Weekly Seasonal Naive",
+            "observations": 6552,
+            "MAE_MW": 2224.128663003663,
+            "RMSE_MW": 3779.4913783348156,
+            "MAPE_percent": 4.287712820945341,
+            "Bias_MW": 194.7330586080586
+        }
+    ],
+    "status": "FINAL_TEST_EVALUATION_COMPLETED"
+}

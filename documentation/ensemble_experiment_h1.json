@@ -1,0 +1,25 @@
+{
+    "experiment": "Random Forest + HistGradientBoosting ensemble",
+    "horizon_hours": 1,
+    "validation_observations": 8759,
+    "weights_tested": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+    ],
+    "best_validation_mae_weights": {
+        "random_forest": 0.5,
+        "hist_gradient_boosting": 0.5
+    },
+    "best_validation_rmse_weights": {
+        "random_forest": 0.5,
+        "hist_gradient_boosting": 0.5
+    },
+    "best_validation_mae_mw": 654.4152984711161,
+    "best_validation_rmse_mw": 864.4402979069185,
+    "validation_used_for_weight_selection": true,
+    "final_test_evaluated": false,
+    "deployment_decision": "Not yet finalized"
+}

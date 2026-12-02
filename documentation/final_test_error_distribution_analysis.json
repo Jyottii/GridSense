@@ -1,0 +1,53 @@
+{
+    "analysis": "Final test error and distribution shift",
+    "period": "2020-01-01 to 2020-09-30",
+    "calendar_timezone": "Europe/Berlin",
+    "model_weights_changed": false,
+    "results": {
+        "1": {
+            "horizon_hours": 1,
+            "actual_mean_mw": 53049.65505703422,
+            "actual_std_mw": 9733.344366595327,
+            "prediction_mean_mw": 53241.94199376911,
+            "prediction_std_mw": 9712.16989126199,
+            "actual_min_mw": 31923.0,
+            "actual_max_mw": 75551.0,
+            "prediction_min_mw": 34201.80678877469,
+            "prediction_max_mw": 74429.79732814114,
+            "mean_error_mw": -192.28693673488644,
+            "error_std_mw": 1048.4799219405268,
+            "worst_month_mae": "April",
+            "best_month_mae": "July"
+        },
+        "6": {
+            "horizon_hours": 6,
+            "actual_mean_mw": 53060.367427701676,
+            "actual_std_mw": 9729.262394112415,
+            "prediction_mean_mw": 53609.73365514121,
+            "prediction_std_mw": 9642.304790030268,
+            "actual_min_mw": 31923.0,
+            "actual_max_mw": 75551.0,
+            "prediction_min_mw": 34409.33591964025,
+            "prediction_max_mw": 74045.82261881712,
+            "mean_error_mw": -549.3662274395302,
+            "error_std_mw": 1903.5481477688193,
+            "worst_month_mae": "April",
+            "best_month_mae": "October"
+        },
+        "24": {
+            "horizon_hours": 24,
+            "actual_mean_mw": 53081.00366300366,
+            "actual_std_mw": 9732.5903683328,
+            "prediction_mean_mw": 53811.50793338195,
+            "prediction_std_mw": 9461.421511216933,
+            "actual_min_mw": 31923.0,
+            "actual_max_mw": 75551.0,
+            "prediction_min_mw": 34542.893700396824,
+            "prediction_max_mw": 74315.29191865078,
+            "mean_error_mw": -730.5042703782876,
+            "error_std_mw": 2334.2840475135204,
+            "worst_month_mae": "April",
+            "best_month_mae": "October"
+        }
+    }
+}

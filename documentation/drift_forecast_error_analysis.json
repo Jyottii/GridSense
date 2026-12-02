@@ -1,0 +1,151 @@
+{
+    "experiment": "Seasonality-adjusted drift vs final-test forecast error",
+    "comparison_period": "January-September 2020",
+    "monthly_observations_per_horizon": 9,
+    "total_merged_records": 27,
+    "horizons": [
+        1,
+        6,
+        24
+    ],
+    "correlations": [
+        {
+            "horizon_hours": 1,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "MAE_MW",
+            "observations": 9,
+            "spearman_rho": -0.10639903531978628,
+            "p_value_exploratory": 0.7852801142335355
+        },
+        {
+            "horizon_hours": 1,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "RMSE_MW",
+            "observations": 9,
+            "spearman_rho": -0.10639903531978628,
+            "p_value_exploratory": 0.7852801142335355
+        },
+        {
+            "horizon_hours": 6,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "MAE_MW",
+            "observations": 9,
+            "spearman_rho": 0.22166465691622145,
+            "p_value_exploratory": 0.5665120966772474
+        },
+        {
+            "horizon_hours": 6,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "RMSE_MW",
+            "observations": 9,
+            "spearman_rho": 0.17733172553297716,
+            "p_value_exploratory": 0.6480762210095415
+        },
+        {
+            "horizon_hours": 24,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "MAE_MW",
+            "observations": 9,
+            "spearman_rho": 0.124132207873084,
+            "p_value_exploratory": 0.7503446179920648
+        },
+        {
+            "horizon_hours": 24,
+            "drift_metric": "drift_window_percentage",
+            "error_metric": "RMSE_MW",
+            "observations": 9,
+            "spearman_rho": 0.186198311809626,
+            "p_value_exploratory": 0.6314687739818639
+        }
+    ],
+    "phase_summary": [
+        {
+            "horizon_hours": 1,
+            "phase": "Apr-Jun",
+            "mean_drift_percentage": 91.1111111111111,
+            "mean_mae_mw": 958.261944295555,
+            "mean_rmse_mw": 1264.5891948443707,
+            "mean_bias_mw": -431.6644765184008,
+            "months": 3
+        },
+        {
+            "horizon_hours": 1,
+            "phase": "Jan-Mar",
+            "mean_drift_percentage": 0.0,
+            "mean_mae_mw": 749.4013101930703,
+            "mean_rmse_mw": 1008.6588930352699,
+            "mean_bias_mw": -16.5252222985136,
+            "months": 3
+        },
+        {
+            "horizon_hours": 1,
+            "phase": "Jul-Sep",
+            "mean_drift_percentage": 94.44444444444444,
+            "mean_mae_mw": 651.7167956955569,
+            "mean_rmse_mw": 856.7156543581578,
+            "mean_bias_mw": -130.01179750242696,
+            "months": 3
+        },
+        {
+            "horizon_hours": 6,
+            "phase": "Apr-Jun",
+            "mean_drift_percentage": 91.1111111111111,
+            "mean_mae_mw": 1943.365890510662,
+            "mean_rmse_mw": 2611.124927409101,
+            "mean_bias_mw": -1129.9807479724832,
+            "months": 3
+        },
+        {
+            "horizon_hours": 6,
+            "phase": "Jan-Mar",
+            "mean_drift_percentage": 0.0,
+            "mean_mae_mw": 1216.668036902058,
+            "mean_rmse_mw": 1665.0716292794525,
+            "mean_bias_mw": -85.58770883234972,
+            "months": 3
+        },
+        {
+            "horizon_hours": 6,
+            "phase": "Jul-Sep",
+            "mean_drift_percentage": 94.44444444444444,
+            "mean_mae_mw": 1088.9088629785824,
+            "mean_rmse_mw": 1401.7963940480088,
+            "mean_bias_mw": -431.2549663534681,
+            "months": 3
+        },
+        {
+            "horizon_hours": 24,
+            "phase": "Apr-Jun",
+            "mean_drift_percentage": 91.1111111111111,
+            "mean_mae_mw": 2270.3581400754606,
+            "mean_rmse_mw": 3577.4194686382943,
+            "mean_bias_mw": -1654.6284240296281,
+            "months": 3
+        },
+        {
+            "horizon_hours": 24,
+            "phase": "Jan-Mar",
+            "mean_drift_percentage": 0.0,
+            "mean_mae_mw": 1266.7417921670874,
+            "mean_rmse_mw": 1677.6239924745823,
+            "mean_bias_mw": 58.084033708167965,
+            "months": 3
+        },
+        {
+            "horizon_hours": 24,
+            "phase": "Jul-Sep",
+            "mean_drift_percentage": 94.44444444444444,
+            "mean_mae_mw": 1156.6679463272887,
+            "mean_rmse_mw": 1481.3448515758428,
+            "mean_bias_mw": -581.2204527384961,
+            "months": 3
+        }
+    ],
+    "interpretation_limitations": [
+        "Only nine monthly observations are available per horizon.",
+        "Monthly drift rates are based on overlapping rolling windows.",
+        "Correlation does not establish that drift caused forecasting deterioration.",
+        "Monthly aggregation can hide within-month timing differences.",
+        "The final 2020 test results remain untouched; no model was retrained."
+    ]
+}

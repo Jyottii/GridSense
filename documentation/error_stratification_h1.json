@@ -1,0 +1,12 @@
+{
+    "analysis": "Forecast error stratification",
+    "horizon_hours": 1,
+    "model": "Random Forest",
+    "validation_observations": 8759,
+    "worst_local_hour": 6,
+    "worst_weekday": "Monday",
+    "worst_month": "December",
+    "worst_ramp_group": "High",
+    "final_test_evaluated": false,
+    "causal_interpretation": false
+}

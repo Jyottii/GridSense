@@ -1,0 +1,249 @@
+{
+    "analysis": "Demand distribution shift versus forecast error",
+    "sample_size_per_horizon": 9,
+    "horizons": [
+        1,
+        6,
+        24
+    ],
+    "shift_metrics": [
+        "percentage_change",
+        "standardized_mean_difference",
+        "wasserstein_distance_mw",
+        "ks_statistic"
+    ],
+    "error_metrics": [
+        "MAE_MW",
+        "RMSE_MW"
+    ],
+    "correlations": [
+        {
+            "horizon_hours": 1,
+            "shift_metric": "percentage_change",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.6166666666666666,
+            "p_value": 0.07692880993776309,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "percentage_change",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.6166666666666666,
+            "p_value": 0.07692880993776309,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.5333333333333333,
+            "p_value": 0.13922686754397814,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.5333333333333333,
+            "p_value": 0.13922686754397814,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.65,
+            "p_value": 0.05807305801714863,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.65,
+            "p_value": 0.05807305801714863,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "ks_statistic",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.35,
+            "p_value": 0.35581957250178897,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 1,
+            "shift_metric": "ks_statistic",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.35,
+            "p_value": 0.35581957250178897,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "percentage_change",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.8333333333333333,
+            "p_value": 0.005265691029161748,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "percentage_change",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.8499999999999999,
+            "p_value": 0.0037047773275858133,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.7666666666666667,
+            "p_value": 0.01594401657897401,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.7833333333333333,
+            "p_value": 0.012519873019449882,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.8166666666666667,
+            "p_value": 0.007224785246358786,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.8666666666666667,
+            "p_value": 0.0024953982859902053,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "ks_statistic",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.5166666666666667,
+            "p_value": 0.1543901209862251,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 6,
+            "shift_metric": "ks_statistic",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.6,
+            "p_value": 0.0876228290414024,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "percentage_change",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.8666666666666667,
+            "p_value": 0.0024953982859902053,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "percentage_change",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.8833333333333333,
+            "p_value": 0.0015905004234978686,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "MAE_MW",
+            "spearman_rho": -0.7999999999999999,
+            "p_value": 0.00962792472537983,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "standardized_mean_difference",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": -0.8166666666666667,
+            "p_value": 0.007224785246358786,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.8499999999999999,
+            "p_value": 0.0037047773275858133,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "wasserstein_distance_mw",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.8666666666666667,
+            "p_value": 0.0024953982859902053,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "ks_statistic",
+            "error_metric": "MAE_MW",
+            "spearman_rho": 0.5666666666666667,
+            "p_value": 0.11163298761149111,
+            "observations": 9
+        },
+        {
+            "horizon_hours": 24,
+            "shift_metric": "ks_statistic",
+            "error_metric": "RMSE_MW",
+            "spearman_rho": 0.5499999999999999,
+            "p_value": 0.12497678418833198,
+            "observations": 9
+        }
+    ],
+    "april_june_summary": [
+        {
+            "horizon_hours": 1,
+            "mean_mae_mw": 958.261944295555,
+            "mean_rmse_mw": 1264.5891948443707,
+            "mean_demand_change_percent": -8.930338327948572,
+            "mean_standardized_shift": -0.8464565435866865,
+            "mean_wasserstein_distance_mw": 4885.423969534049,
+            "mean_ks_statistic": 0.6261648745519713
+        },
+        {
+            "horizon_hours": 6,
+            "mean_mae_mw": 1943.365890510662,
+            "mean_rmse_mw": 2611.124927409101,
+            "mean_demand_change_percent": -8.930338327948572,
+            "mean_standardized_shift": -0.8464565435866865,
+            "mean_wasserstein_distance_mw": 4885.423969534049,
+            "mean_ks_statistic": 0.6261648745519713
+        },
+        {
+            "horizon_hours": 24,
+            "mean_mae_mw": 2270.3581400754606,
+            "mean_rmse_mw": 3577.4194686382943,
+            "mean_demand_change_percent": -8.930338327948572,
+            "mean_standardized_shift": -0.8464565435866865,
+            "mean_wasserstein_distance_mw": 4885.423969534049,
+            "mean_ks_statistic": 0.6261648745519713
+        }
+    ],
+    "limitations": [
+        "Only nine monthly observations are available per horizon.",
+        "Monthly observations are not independent.",
+        "Correlation does not establish causation.",
+        "The analysis is diagnostic and does not modify model weights.",
+        "2020 test results remain a final holdout evaluation."
+    ]
+}

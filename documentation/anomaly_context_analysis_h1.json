@@ -1,0 +1,15 @@
+{
+    "analysis": "Retrospective anomaly context investigation",
+    "forecast_horizon_hours": 1,
+    "event_count_analyzed": 46,
+    "demand_ramp_99th_percentile_mw": 7946.039999999994,
+    "extreme_demand_ramp_event_count": 2,
+    "variables": [
+        "demand",
+        "wind_generation",
+        "solar_generation"
+    ],
+    "causal_interpretation": false,
+    "future_actual_values_used_for_forecasting": false,
+    "final_test_evaluated": false
+}

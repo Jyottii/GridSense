@@ -1,0 +1,31 @@
+{
+    "experiment": "Seasonality-adjusted concept drift monitoring",
+    "reference_period": {
+        "start": "2015-01-01 00:00:00+01:00",
+        "end": "2019-01-01 00:00:00+01:00",
+        "observations": 1462
+    },
+    "monitoring_period": {
+        "start": "2019-01-02 00:00:00+01:00",
+        "end": "2020-10-01 00:00:00+02:00",
+        "observations": 639
+    },
+    "seasonal_adjustment": "Training-only month-of-year and weekday expected demand",
+    "window_days": 30,
+    "bootstrap_samples": 1000,
+    "threshold_percentile": 99,
+    "wasserstein_threshold_standardized": 1.1724090827526947,
+    "mean_shift_threshold": 1.2070516917149567,
+    "total_windows": 610,
+    "wasserstein_flags": 180,
+    "mean_shift_flags": 178,
+    "consensus_drift_windows": 178,
+    "consensus_drift_percentage": 29.18032786885246,
+    "limitations": [
+        "Seasonal adjustment removes historical month and weekday averages, not every possible seasonal effect.",
+        "Rolling windows overlap and are not independent.",
+        "Bootstrap thresholds are empirical monitoring limits.",
+        "A drift alert is not proof of a grid incident or causal change.",
+        "The monitoring experiment is retrospective."
+    ]
+}

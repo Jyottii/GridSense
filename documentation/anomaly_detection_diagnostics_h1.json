@@ -1,0 +1,33 @@
+{
+    "project": "GridSense",
+    "horizon_hours": 1,
+    "model": "Random Forest",
+    "validation_observations": 8759,
+    "global_mad": {
+        "median_residual_mw": 29.828690476206248,
+        "mad_mw": 530.5651488095027,
+        "threshold": 3.5,
+        "anomaly_count": 93
+    },
+    "empirical_tail": {
+        "quantile": 0.995,
+        "threshold_absolute_residual_mw": 3207.6605187698437,
+        "anomaly_count": 44
+    },
+    "rolling_mad": {
+        "window_hours": 168,
+        "minimum_history": 120,
+        "threshold": 3.5,
+        "anomaly_count": 66
+    },
+    "detector_overlap": {
+        "no_detector": 8648,
+        "one_detector": 46,
+        "two_detectors": 38,
+        "all_three_detectors": 27
+    },
+    "consensus_anomaly_count": 65,
+    "threshold_calibration": "Exploratory validation-only",
+    "ground_truth_labels_available": false,
+    "final_test_evaluated": false
+}

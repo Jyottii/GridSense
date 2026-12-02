@@ -1,0 +1,29 @@
+{
+    "experiment": "Historical reference-based concept drift monitoring",
+    "reference_period": {
+        "start": "2015-01-01 00:00:00+01:00",
+        "end": "2019-01-01 00:00:00+01:00",
+        "observations": 1462
+    },
+    "monitoring_period": {
+        "start": "2019-01-02 00:00:00+01:00",
+        "end": "2020-10-01 00:00:00+02:00",
+        "observations": 639
+    },
+    "window_days": 30,
+    "bootstrap_samples": 1000,
+    "threshold_method": "99th percentile of contiguous reference-period blocks",
+    "wasserstein_threshold_mw": 6424.09135322948,
+    "absolute_smd_threshold": 0.9931364083590947,
+    "total_windows": 610,
+    "wasserstein_flags": 64,
+    "smd_flags": 65,
+    "consensus_drift_windows": 64,
+    "consensus_drift_percentage": 10.491803278688524,
+    "limitations": [
+        "Drift flags indicate distributional changes, not confirmed operational incidents.",
+        "The 30-day windows overlap and are therefore not independent.",
+        "The bootstrap threshold is an empirical reference threshold, not a formal hypothesis test.",
+        "The monitoring experiment is retrospective."
+    ]
+}

@@ -1,0 +1,237 @@
+{
+    "analysis": "Historical demand regime comparison",
+    "calendar_timezone": "Europe/Berlin",
+    "partition_definition": {
+        "training": "Before 2019-01-01 UTC",
+        "validation": "2019-01-01 to 2019-12-31 UTC",
+        "test": "2020-01-01 to 2020-09-30 UTC"
+    },
+    "period_summary": [
+        {
+            "period": "Final Test (2020 Jan-Sep)",
+            "observations": 6576.0,
+            "mean_mw": 53047.851125304136,
+            "median_mw": 52835.5,
+            "std_mw": 9734.443588546477,
+            "min_mw": 31923.0,
+            "p05_mw": 37915.25,
+            "p25_mw": 44999.25,
+            "p75_mw": 60524.25,
+            "p95_mw": 69851.5,
+            "max_mw": 75551.0
+        },
+        {
+            "period": "Training (2015-2018)",
+            "observations": 35064.0,
+            "mean_mw": 55826.57654574492,
+            "median_mw": 55458.0,
+            "std_mw": 10033.521354908913,
+            "min_mw": 31307.0,
+            "p05_mw": 40191.15,
+            "p25_mw": 47340.0,
+            "p75_mw": 64805.0,
+            "p95_mw": 70926.7,
+            "max_mw": 77549.0
+        },
+        {
+            "period": "Validation (2019)",
+            "observations": 8760.0,
+            "mean_mw": 55990.25867579909,
+            "median_mw": 55497.5,
+            "std_mw": 9892.633982490426,
+            "min_mw": 33295.0,
+            "p05_mw": 40489.55,
+            "p25_mw": 47716.0,
+            "p75_mw": 64697.25,
+            "p95_mw": 71134.59999999999,
+            "max_mw": 76311.0
+        }
+    ],
+    "annual_summary": [
+        {
+            "local_year": 2015,
+            "observations": 8759,
+            "mean_mw": 54738.4566731362,
+            "median_mw": 54385.0,
+            "std_mw": 9889.705988251699,
+            "min_mw": 32418.0,
+            "max_mw": 75817.0
+        },
+        {
+            "local_year": 2016,
+            "observations": 8784,
+            "mean_mw": 55440.85530510018,
+            "median_mw": 54974.0,
+            "std_mw": 10071.794451496575,
+            "min_mw": 31307.0,
+            "max_mw": 76602.0
+        },
+        {
+            "local_year": 2017,
+            "observations": 8760,
+            "mean_mw": 56178.04600456621,
+            "median_mw": 55883.5,
+            "std_mw": 10165.039523834434,
+            "min_mw": 33835.0,
+            "max_mw": 77549.0
+        },
+        {
+            "local_year": 2018,
+            "observations": 8760,
+            "mean_mw": 56951.347716894976,
+            "median_mw": 56568.0,
+            "std_mw": 9869.82885792682,
+            "min_mw": 35118.0,
+            "max_mw": 76925.0
+        },
+        {
+            "local_year": 2019,
+            "observations": 8760,
+            "mean_mw": 55990.331849315065,
+            "median_mw": 55497.5,
+            "std_mw": 9892.535336354154,
+            "min_mw": 33295.0,
+            "max_mw": 76311.0
+        },
+        {
+            "local_year": 2020,
+            "observations": 6577,
+            "mean_mw": 53046.22228979778,
+            "median_mw": 52828.0,
+            "std_mw": 9734.599712760257,
+            "min_mw": 31923.0,
+            "max_mw": 75551.0
+        }
+    ],
+    "matched_month_comparison": [
+        {
+            "local_month": 1,
+            "mean_2019_mw": 61579.0,
+            "mean_2020_mw": 59342.44086021505,
+            "difference_2020_vs_2019_mw": -2236.5591397849494,
+            "percentage_change": -3.6320160116028997,
+            "month_name": "January"
+        },
+        {
+            "local_month": 2,
+            "mean_2019_mw": 60611.54761904762,
+            "mean_2020_mw": 59758.933908045976,
+            "difference_2020_vs_2019_mw": -852.6137110016425,
+            "percentage_change": -1.406685267897206,
+            "month_name": "February"
+        },
+        {
+            "local_month": 3,
+            "mean_2019_mw": 58026.21399730821,
+            "mean_2020_mw": 56218.42261103634,
+            "difference_2020_vs_2019_mw": -1807.7913862718706,
+            "percentage_change": -3.1154736139699426,
+            "month_name": "March"
+        },
+        {
+            "local_month": 4,
+            "mean_2019_mw": 54526.75833333333,
+            "mean_2020_mw": 49441.009722222225,
+            "difference_2020_vs_2019_mw": -5085.748611111107,
+            "percentage_change": -9.327069436295616,
+            "month_name": "April"
+        },
+        {
+            "local_month": 5,
+            "mean_2019_mw": 54465.85887096774,
+            "mean_2020_mw": 48682.22446236559,
+            "difference_2020_vs_2019_mw": -5783.634408602149,
+            "percentage_change": -10.618825312759428,
+            "month_name": "May"
+        },
+        {
+            "local_month": 6,
+            "mean_2019_mw": 53267.305555555555,
+            "mean_2020_mw": 49621.09444444445,
+            "difference_2020_vs_2019_mw": -3646.211111111108,
+            "percentage_change": -6.845120234790671,
+            "month_name": "June"
+        },
+        {
+            "local_month": 7,
+            "mean_2019_mw": 54437.76612903226,
+            "mean_2020_mw": 51132.2123655914,
+            "difference_2020_vs_2019_mw": -3305.553763440861,
+            "percentage_change": -6.072170110003785,
+            "month_name": "July"
+        },
+        {
+            "local_month": 8,
+            "mean_2019_mw": 52183.67473118279,
+            "mean_2020_mw": 50800.39919354839,
+            "difference_2020_vs_2019_mw": -1383.2755376344066,
+            "percentage_change": -2.6507821550708437,
+            "month_name": "August"
+        },
+        {
+            "local_month": 9,
+            "mean_2019_mw": 53254.34861111111,
+            "mean_2020_mw": 52635.03055555555,
+            "difference_2020_vs_2019_mw": -619.3180555555591,
+            "percentage_change": -1.1629436312856207,
+            "month_name": "September"
+        }
+    ],
+    "phase_comparison": [
+        {
+            "local_year": 2019,
+            "demand_phase": "Apr-Jun",
+            "observations": 2184,
+            "mean_mw": 54090.80815018315,
+            "median_mw": 52594.5,
+            "std_mw": 9464.159166488982
+        },
+        {
+            "local_year": 2019,
+            "demand_phase": "Jan-Feb",
+            "observations": 1416,
+            "mean_mw": 61119.87005649717,
+            "median_mw": 61453.5,
+            "std_mw": 9430.718552754372
+        },
+        {
+            "local_year": 2019,
+            "demand_phase": "Jul-Sep",
+            "observations": 2208,
+            "mean_mw": 53292.33831521739,
+            "median_mw": 52954.5,
+            "std_mw": 9218.80901405617
+        },
+        {
+            "local_year": 2020,
+            "demand_phase": "Apr-Jun",
+            "observations": 2184,
+            "mean_mw": 49241.89102564102,
+            "median_mw": 48560.5,
+            "std_mw": 8439.106548975871
+        },
+        {
+            "local_year": 2020,
+            "demand_phase": "Jan-Feb",
+            "observations": 1440,
+            "mean_mw": 59543.745833333334,
+            "median_mw": 58914.5,
+            "std_mw": 9494.24284259974
+        },
+        {
+            "local_year": 2020,
+            "demand_phase": "Jul-Sep",
+            "observations": 2208,
+            "mean_mw": 51510.45516304348,
+            "median_mw": 50981.5,
+            "std_mw": 8985.043580976335
+        }
+    ],
+    "interpretation_limitations": [
+        "Observed demand differences do not establish causality.",
+        "Seasonality and weather can influence demand differences.",
+        "2020 is a partial calendar year.",
+        "Training period covers four years while validation covers one year.",
+        "No model retraining or tuning was performed."
+    ]
+}

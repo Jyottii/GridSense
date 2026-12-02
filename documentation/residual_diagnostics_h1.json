@@ -1,0 +1,84 @@
+{
+    "project": "GridSense",
+    "forecast_horizon_hours": 1,
+    "model": "Random Forest",
+    "validation_observations": 8759,
+    "residual_definition": "actual_demand_mw - predicted_demand_mw",
+    "residual_statistics": {
+        "observations": 8759,
+        "mean_bias_mw": 4.671600628012608,
+        "median_residual_mw": 29.828690476206248,
+        "standard_deviation_mw": 914.0311771918523,
+        "minimum_residual_mw": -9764.166857142845,
+        "maximum_residual_mw": 5448.720297619024,
+        "mean_absolute_residual_mw": 677.7373188688933,
+        "rmse_mw": 913.9909378634719,
+        "skewness": -0.4763511757835211,
+        "excess_kurtosis": 5.141632378035036,
+        "percentiles": {
+            "1": -2308.895831071433,
+            "5": -1442.6961380952278,
+            "25": -508.4054940476235,
+            "50": 29.828690476206248,
+            "75": 552.8263829365169,
+            "95": 1393.5982488095099,
+            "99": 2275.0344763095195
+        },
+        "absolute_error_percentiles": {
+            "50": 529.7780734127009,
+            "75": 935.7463779762111,
+            "90": 1414.8605293650762,
+            "95": 1782.5935511904693,
+            "99": 2782.7472682539587,
+            "99.5": 3207.6605187698437
+        }
+    },
+    "residual_autocorrelation": {
+        "1": 0.6232769427687715,
+        "6": 0.10448503969717883,
+        "12": 0.11524474866225673,
+        "24": 0.2926698761306864,
+        "48": 0.21144977463674272,
+        "72": 0.1768595799742732,
+        "168": 0.17853216514330525
+    },
+    "weekday_summary": [
+        {
+            "weekday": "Friday",
+            "mean_absolute_error_mw": 683.6609840443678,
+            "mean_bias_mw": -189.55593057742524
+        },
+        {
+            "weekday": "Monday",
+            "mean_absolute_error_mw": 698.488129533239,
+            "mean_bias_mw": 128.69141176202763
+        },
+        {
+            "weekday": "Saturday",
+            "mean_absolute_error_mw": 690.2266317309269,
+            "mean_bias_mw": -103.5275559973442
+        },
+        {
+            "weekday": "Sunday",
+            "mean_absolute_error_mw": 697.6272734645049,
+            "mean_bias_mw": 131.02184878881926
+        },
+        {
+            "weekday": "Thursday",
+            "mean_absolute_error_mw": 666.8499419207591,
+            "mean_bias_mw": -55.78343685617992
+        },
+        {
+            "weekday": "Tuesday",
+            "mean_absolute_error_mw": 670.0272277273432,
+            "mean_bias_mw": 84.15601654653531
+        },
+        {
+            "weekday": "Wednesday",
+            "mean_absolute_error_mw": 638.0428079015447,
+            "mean_bias_mw": 35.57506360399702
+        }
+    ],
+    "anomaly_thresholds_selected": false,
+    "final_test_evaluated": false
+}

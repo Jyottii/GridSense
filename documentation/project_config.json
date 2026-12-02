@@ -1,0 +1,14 @@
+{
+    "project_name": "GridSense",
+    "version": "0.1.0",
+    "description": "Electricity demand forecasting, anomaly detection and reliability analysis",
+    "random_seed": 42,
+    "data_source": "Open Power System Data",
+    "frequency": "hourly",
+    "forecast_horizons": [
+        1,
+        6,
+        24
+    ],
+    "created_at": "2026-12-01T17:46:06.557617"
+}

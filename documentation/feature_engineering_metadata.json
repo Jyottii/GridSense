@@ -1,0 +1,58 @@
+{
+    "project": "GridSense",
+    "feature_strategy": "Historical demand and known calendar features",
+    "timezone_for_calendar": "Europe/Berlin",
+    "timestamp_for_lags": "UTC",
+    "lag_periods_hours": [
+        1,
+        2,
+        3,
+        6,
+        12,
+        24,
+        48,
+        168
+    ],
+    "rolling_windows_hours": [
+        6,
+        12,
+        24,
+        168
+    ],
+    "rolling_features_shifted_before_calculation": true,
+    "future_actual_generation_features_used": false,
+    "forecast_horizons_hours": [
+        1,
+        6,
+        24
+    ],
+    "datasets": {
+        "1": {
+            "horizon_hours": 1,
+            "rows": 50231,
+            "feature_count": 26,
+            "target_missing": 0,
+            "start": "2015-01-08 00:00:00+00:00",
+            "end": "2020-09-30 22:00:00+00:00",
+            "output": "/content/drive/MyDrive/GridSense/data/processed/gridsense_supervised_h1.csv"
+        },
+        "6": {
+            "horizon_hours": 6,
+            "rows": 50226,
+            "feature_count": 26,
+            "target_missing": 0,
+            "start": "2015-01-08 00:00:00+00:00",
+            "end": "2020-09-30 17:00:00+00:00",
+            "output": "/content/drive/MyDrive/GridSense/data/processed/gridsense_supervised_h6.csv"
+        },
+        "24": {
+            "horizon_hours": 24,
+            "rows": 50208,
+            "feature_count": 26,
+            "target_missing": 0,
+            "start": "2015-01-08 00:00:00+00:00",
+            "end": "2020-09-29 23:00:00+00:00",
+            "output": "/content/drive/MyDrive/GridSense/data/processed/gridsense_supervised_h24.csv"
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "analysis": "Conditional Random Forest vs HistGradientBoosting",
+    "forecast_horizon_hours": 1,
+    "validation_observations": 8759,
+    "actual_target_alignment": "PASS",
+    "random_forest": {
+        "MAE_MW": 677.7373188688933,
+        "RMSE_MW": 913.9909378634719,
+        "bias_MW": 4.671600628012608
+    },
+    "hist_gradient_boosting": {
+        "MAE_MW": 692.5232413584567,
+        "RMSE_MW": 904.1581778590687,
+        "bias_MW": -13.076462191496391
+    },
+    "final_test_evaluated": false
+}

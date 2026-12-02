@@ -1,0 +1,55 @@
+{
+    "rows": 50401,
+    "columns": [
+        "utc_timestamp",
+        "DE_load_actual_entsoe_transparency",
+        "DE_load_forecast_entsoe_transparency",
+        "DE_solar_generation_actual",
+        "DE_wind_generation_actual",
+        "DE_wind_offshore_generation_actual",
+        "DE_wind_onshore_generation_actual",
+        "DE_LU_load_actual_entsoe_transparency",
+        "DE_LU_load_forecast_entsoe_transparency"
+    ],
+    "start_timestamp": "2014-12-31 23:00:00+00:00",
+    "end_timestamp": "2020-09-30 23:00:00+00:00",
+    "duplicate_timestamps": 0,
+    "missing_values": {
+        "DE_load_actual_entsoe_transparency": {
+            "count": 1,
+            "percentage": 0.002
+        },
+        "DE_load_forecast_entsoe_transparency": {
+            "count": 25,
+            "percentage": 0.0496
+        },
+        "DE_solar_generation_actual": {
+            "count": 104,
+            "percentage": 0.2063
+        },
+        "DE_wind_generation_actual": {
+            "count": 75,
+            "percentage": 0.1488
+        },
+        "DE_wind_offshore_generation_actual": {
+            "count": 75,
+            "percentage": 0.1488
+        },
+        "DE_wind_onshore_generation_actual": {
+            "count": 73,
+            "percentage": 0.1448
+        },
+        "DE_LU_load_actual_entsoe_transparency": {
+            "count": 32877,
+            "percentage": 65.2308
+        },
+        "DE_LU_load_forecast_entsoe_transparency": {
+            "count": 33745,
+            "percentage": 66.953
+        }
+    },
+    "timestamp_interval_counts": {
+        "one_hour": 50400,
+        "longer_than_one_hour": 0
+    }
+}

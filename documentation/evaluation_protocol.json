@@ -1,0 +1,42 @@
+{
+    "project": "GridSense",
+    "target": "demand_mw",
+    "target_unit": "MW",
+    "timestamp_standard": "UTC",
+    "calendar_timezone": "Europe/Berlin",
+    "split_strategy": "Chronological",
+    "training_period": "Before 2019-01-01 UTC",
+    "validation_period": "2019-01-01 to 2019-12-31 UTC",
+    "test_period": "2020-01-01 to 2020-09-30 UTC",
+    "test_used_for_model_selection": false,
+    "random_seed": 42,
+    "split_summary": {
+        "train": {
+            "records": 35065,
+            "start": "2014-12-31 23:00:00+00:00",
+            "end": "2018-12-31 23:00:00+00:00",
+            "target_missing": 1,
+            "target_available": 35064,
+            "target_mean_mw": 55826.57654574492,
+            "target_std_mw": 10033.521354908913
+        },
+        "validation": {
+            "records": 8760,
+            "start": "2019-01-01 00:00:00+00:00",
+            "end": "2019-12-31 23:00:00+00:00",
+            "target_missing": 0,
+            "target_available": 8760,
+            "target_mean_mw": 55990.25867579909,
+            "target_std_mw": 9892.633982490426
+        },
+        "test": {
+            "records": 6576,
+            "start": "2020-01-01 00:00:00+00:00",
+            "end": "2020-09-30 23:00:00+00:00",
+            "target_missing": 0,
+            "target_available": 6576,
+            "target_mean_mw": 53047.851125304136,
+            "target_std_mw": 9734.443588546477
+        }
+    }
+}
